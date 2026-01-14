@@ -2,6 +2,8 @@
 ![Project Status](https://img.shields.io/badge/Status-Finished-brightgreen)![Requirements](https://img.shields.io/badge/Requirements-Fulfilled-success)![Known Issues](https://img.shields.io/badge/Issues-0-green)![Tests](https://img.shields.io/badge/Tests-All%20Pass-brightgreen)
 
 
+Note: This project was originally developed on the University of Strasbourg's internal GitLab. Migrated to GitHub for portfolio purposes.
+
 ## Team Members
 - Shafizada Suleyman
 - Aysu Abdullayeva
